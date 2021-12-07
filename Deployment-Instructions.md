@@ -1,3 +1,6 @@
+If you want to rebuild our platform based on our codes by yourself, these deployment instructions are for you.
+
+## Creating your central ec2 instance
 1. Clone our Github repository
 
     `git clone https://github.com/Zihang97/CS-EC528-Project.git`
@@ -37,5 +40,16 @@
 
    Whichever method you choose, please change the password of the admin UNIX user by using the UNIX `passwd admin` command. 
 
-5. Configure the Central EC2 Instance
+## Deploying WebUI and terraform
+1. Transfer folder "WebUI" in our project to your central ec2 instance
+
+    There are multiple ways to do that and here are two tutorials recommended.
+
+    [SCP/ FileZilla](https://angus.readthedocs.io/en/2014/amazon/transfer-files-between-instance.html)
+
+    [AWS Offical Guide](https://docs.aws.amazon.com/transfer/latest/userguide/transfer-file.html)
+
+2. 
+
+
 
