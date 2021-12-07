@@ -25,3 +25,10 @@ After logging in you'll be redirected to main page. In this page you can create 
 <p>
   <img src='https://github.com/Zihang97/CS-EC528-Project/blob/main/Images/mainpage.PNG' width=1000>
 </p>
+
+### Connect to your pipeline
+You can connect to your pipeline by running following command in your console:
+
+`ssh <DNS value shown in the page>`
+
+And the default password is `password1`, please change it after connection.
