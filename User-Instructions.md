@@ -33,4 +33,10 @@ You can connect to your pipeline by running following command in your console:
 
 And the default password is `password1`, please change it after connection.
 
-You can change password by entering command `passwd <username>pipeline<id>` 
+You can change password by entering command `passwd <username>` 
+
+
+### Use tool we provided
+Data transformation tools are python scripts that you can run directly and follow prompts.
+
+S3 bucket access tool is a python module that you can import when writing python codes. It provides three functions to list, upload and download your bucket.
