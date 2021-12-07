@@ -63,11 +63,24 @@ If you want to rebuild our platform based on our codes by yourself, these deploy
 
     [MySQL Installation](https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-20-04)
 
-    After installing mysql, you need to create a user named `test` and please put your password to `test` user in `database.py` file.
-
-4. Add a secret you want for AES Encryption
+4. Add a secret for AES Encryption
     
     Enter any secret you want for AES Encryption in `encryptpwd.py` file.
 
+5. Configure MySQL
 
+    * create a mysql user named `test` and put your password to `test` user in `database.py` file
+    * create database `cloud_platform` manually
+    * create table `user` in `cloud_platform` database
+
+        `create table user (username varchar(40), password varchar(40);`
+
+6. Run WebUI script
+
+    `python3 cloudplatform.py`
+
+    The website will be available at `http://<your central ec2 public ipv4 ip>:5000/`
+
+
+    
 
