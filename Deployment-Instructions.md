@@ -40,7 +40,7 @@ If you want to rebuild our platform based on our codes by yourself, these deploy
 
    Whichever method you choose, please change the password of the admin UNIX user by using the UNIX `passwd admin` command. 
 
-## Deploying WebUI and terraform
+## Deploying WebUI
 1. Transfer folder `WebUI` in our project to your central ec2 instance
 
     There are multiple ways to do that and here are two tutorials recommended.
