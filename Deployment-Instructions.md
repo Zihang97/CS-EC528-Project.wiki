@@ -35,7 +35,7 @@
       * Username: admin
       * Password: password1
 
-   Whichever method you choose, please change the password of the admin UNIX user by using the UNIX `passwd` command. 
+   Whichever method you choose, please change the password of the admin UNIX user by using the UNIX `passwd admin` command. 
 
 5. Configure the Central EC2 Instance
 
