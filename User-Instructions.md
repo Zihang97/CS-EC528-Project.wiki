@@ -3,6 +3,25 @@ These instructions are for users that want to use our platform.
 Our website is available at `http://3.19.240.245:5000/` (Currently AWS seems crashed and we'll rerun our scripts once AWS recovers)
 
 ### Register
+First you need to create an account on our website.
 <p>
-  <img src='https://github.com/Zihang97/CS-EC528-Project/blob/main/Images/register.PNG' height=500>
+  <img src='https://github.com/Zihang97/CS-EC528-Project/blob/main/Images/register.PNG' width=1000>
+</p>
+
+### Login
+After registration, you can enter your username and password to log in.
+<p>
+  <img src='https://github.com/Zihang97/CS-EC528-Project/blob/main/Images/login.PNG' width=1000>
+</p>
+
+### Manage you pipelines
+After logging in you'll be redirected to main page. In this page you can create new pipeline and manage existing pipelines.
+
+(When creating new pipeline please only choose 1 CPU, 1 GB memory and 8 GB storage because this is the configuration for AWS free tier)
+
+(And please don't create more than 1 pipeline as AWS free tier only allow us to manage two ec2 instance and one is our central ec2)
+
+(please save our wallet <3)
+<p>
+  <img src='https://github.com/Zihang97/CS-EC528-Project/blob/main/Images/mainpage.PNG' width=1000>
 </p>
