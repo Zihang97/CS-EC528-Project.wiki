@@ -41,7 +41,7 @@ If you want to rebuild our platform based on our codes by yourself, these deploy
    Whichever method you choose, please change the password of the admin UNIX user by using the UNIX `passwd admin` command. 
 
 ## Deploying WebUI and terraform
-1. Transfer folder "WebUI" in our project to your central ec2 instance
+1. Transfer folder `WebUI` in our project to your central ec2 instance
 
     There are multiple ways to do that and here are two tutorials recommended.
 
@@ -49,7 +49,25 @@ If you want to rebuild our platform based on our codes by yourself, these deploy
 
     [AWS Offical Guide](https://docs.aws.amazon.com/transfer/latest/userguide/transfer-file.html)
 
-2. 
+2. Install necessary libraries
+
+    There are some libraries that you should install manually.
+
+    `pip3 install pymysql arc4 flask boto3`
+
+3. Install necessary applications
+    
+    You also need to install terraform and mysql. Here are the tutorials:
+
+    [Terraform Installation](https://learn.hashicorp.com/tutorials/terraform/install-cli)
+
+    [MySQL Installation](https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-20-04)
+
+    After installing mysql, you need to create a user named `test` and please put your password to `test` user in `database.py` file.
+
+4. Add a secret you want for AES Encryption
+    
+    Enter any secret you want for AES Encryption in `encryptpwd.py` file.
 
 
 
