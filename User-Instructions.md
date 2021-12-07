@@ -32,3 +32,5 @@ You can connect to your pipeline by running following command in your console:
 `ssh <DNS value shown in the page>`
 
 And the default password is `password1`, please change it after connection.
+
+You can change password by entering command `passwd <username>pipeline<id>` 
