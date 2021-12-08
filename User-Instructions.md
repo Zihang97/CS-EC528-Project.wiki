@@ -1,6 +1,6 @@
 These instructions are for users that want to use our platform.
 
-Our website is available at http://3.19.240.245:5000/ (Currently AWS seems crashed and we'll rerun our scripts once AWS recovers)
+Our website is available at http://3.19.240.245:5000/
 
 ### Register
 First you need to create an account on our website.
